@@ -6,16 +6,12 @@
 ![SQL](https://img.shields.io/badge/SQL-Window%20Functions-orange)
 ![Plotly](https://img.shields.io/badge/Plotly-Dataviz-3F4F75?logo=plotly&logoColor=white)
 
-## 🌐 Dashboard Interactif (Streamlit)
-*Cliquez sur l'image ci-dessous pour tester l'application en direct :*
-
-
-[![Aperçu Streamlit](streamlit_preview.png)]https://dakar-immo-tracker.streamlit.app/
 
 ## 📊 Version Power BI Desktop
 *Aperçu du rapport réalisé sur Power BI (avec thème personnalisé JSON) :*
 
 ![Aperçu Power BI](powerbi_preview.png)
+📥 Vous pouvez télécharger le fichier complet dakar_immob.pbix directement depuis ce dépôt pour explorer le modèle de données et les mesures DAX.
 
 > **💡 En 7 secondes :** Application web interactive analysant **968 annonces immobilières** réparties sur **29 quartiers de Dakar**, intégrant un algorithme SQL qui a permis d'identifier **224 « Bonnes Affaires »** sous-évaluées par rapport au prix de leur secteur.  
 > 👉 **[Tester le Dashboard en direct]https://dakar-immo-tracker.streamlit.app/**
